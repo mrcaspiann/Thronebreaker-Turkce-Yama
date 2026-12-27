@@ -2,7 +2,7 @@
 
 Thronebreaker: The Witcher Tales için Türkçe yama. Diyaloglar, menüler, görevler, kartlar ve mektuplar Türkçe. Tek tıkla kurulum ve kaldırma.
 
-**Hazırlayan:** [Mr. Caspian](https://steamcommunity.com/id/MrCaspian/)
+**Hazırlayan:** [Mr. Caspian](https://steamcommunity.com/id/MrCaspian/) · **Steam rehberi:** [aç](https://steamcommunity.com/sharedfiles/filedetails/?id=3864418139)
 
 ## Yama Hakkında
 
@@ -76,7 +76,7 @@ Hayır. Yama kayıt dosyalarına dokunmaz.
 Hayır, her bölüm baştan sona denetlenmedi. Gördüğünüz hataları bildirin.
 
 **Çeviri hatası buldum.**  
-GitHub'da [Issues](https://github.com/mrcaspiann/Thronebreaker-Turkce-Yama/issues) bölümüne yazın. Ekran görüntüsü ve oyunun neresinde olduğunu eklerseniz çok yardımcı olur.
+Steam rehberinin yorumlarına veya GitHub'da [Issues](https://github.com/mrcaspiann/Thronebreaker-Turkce-Yama/issues) bölümüne yazın. Ekran görüntüsü ve oyunun neresinde olduğunu eklerseniz çok yardımcı olur.
 
 ## Yamayı kaynaktan derlemek (geliştiriciler için)
 
@@ -107,7 +107,7 @@ py -X utf8 tools\make_paket.py
 
 ## Teşekkürler
 
-Yamayı beğendiyseniz GitHub sayfasına **yıldız** vermeyi unutmayın.
+Yamayı beğendiyseniz Steam rehberine **puan vermeyi** ve **favorilere eklemeyi** unutmayın.
 
 **Diğer Türkçe yamalarım:**
 
