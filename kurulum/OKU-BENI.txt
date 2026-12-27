@@ -1,0 +1,25 @@
+﻿Thronebreaker: The Witcher Tales - Türkçe Yama v1.0
+Hazırlayan: Mr. Caspian
+
+KURULUM
+1. Oyunu kapatın.
+2. Zip dosyasını herhangi bir klasöre çıkarın.
+3. Kur.bat dosyasına çift tıklayın. Oyun klasörü otomatik bulunur, bulunamazsa yolu sorulur.
+4. "Türkçe yama kuruldu!" yazısını görünce pencereyi kapatın.
+5. Oyunda metin dili English olarak kalmalı (yama İngilizcenin yerine geçer).
+
+KALDIRMA
+Kaldir.bat dosyasını çalıştırın. Oyun özgün hâline döner.
+Alternatif: Steam > oyuna sağ tık > Özellikler > Yüklü Dosyalar > Oyun dosyalarının bütünlüğünü doğrula.
+
+NOTLAR
+- Seslendirme değişmez. Açılıştaki "LOADING" yazısı İngilizce kalır.
+- Kayıt dosyalarınıza (save) dokunmaz.
+- Oyun güncellenir ve Türkçe giderse Kur.bat'ı yeniden çalıştırın.
+- "Aynı değil" uyarısı alırsanız hiçbir dosya değiştirilmemiştir. Steam'den dosyaların bütünlüğünü doğrulayıp yeniden deneyin.
+- Windows'un bölge ayarını değiştirirseniz Kur.bat'ı yeniden çalıştırın (büyük İ harfi bu ayara bağlıdır).
+- Kur.bat hata verirse sağ tıklayıp "Yönetici olarak çalıştır" deneyin.
+- Kur.bat kısa bir PowerShell betiğini (yama.ps1) çalıştırır, Not Defteri ile okuyabilirsiniz.
+
+Bu yama gayriresmî ve ücretsiz bir hayran çalışmasıdır. CD PROJEKT RED ile bağlantısı yoktur.
+Bütün haklar sahiplerine aittir. Oyunun yasal bir kopyası gerekir.
