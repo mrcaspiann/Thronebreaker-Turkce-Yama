@@ -1,0 +1,5 @@
+# Oyuna ait dosyalar depoya girmez
+/backup/
+/source_en/
+/work/
+__pycache__/
